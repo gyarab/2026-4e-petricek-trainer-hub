@@ -158,3 +158,77 @@ class AccountFlowTests(TestCase):
 
         self.assertRedirects(response, reverse("login"))
         self.assertNotIn("_auth_user_id", self.client.session)
+
+
+class PersonalInfoTests(TestCase):
+    def setUp(self):
+        self.trainer = User.objects.create_user(
+            username="trainer",
+            password="test-password",
+            is_trainer=True,
+        )
+        self.client_user = User.objects.create_user(
+            username="client",
+            password="test-password",
+        )
+        self.profile = self.client_user.client_profile
+        self.profile.trainer = self.trainer
+        self.profile.save()
+
+    def test_personal_info_saves_own_fields_without_changing_trainer(self):
+        self.client.force_login(self.client_user)
+
+        response = self.client.post(
+            reverse("personal_info"),
+            {
+                "birth_date": "1995-04-12",
+                "height_cm": "175",
+                "weight_kg": "82.5",
+                "target_weight_kg": "78.0",
+                "goal": ClientProfile.Goal.STRENGTH,
+                "goal_note": "Zlepšit dřep",
+                "experience": ClientProfile.Experience.INTERMEDIATE,
+                "training_days": "4",
+                "limitations": "Citlivé koleno",
+                "trainer": "",
+            },
+        )
+
+        self.assertRedirects(response, reverse("personal_info"))
+        self.profile.refresh_from_db()
+        self.assertEqual(self.profile.trainer, self.trainer)
+        self.assertEqual(str(self.profile.weight_kg), "82.5")
+        self.assertEqual(self.profile.training_days, 4)
+        self.assertEqual(self.profile.limitations, "Citlivé koleno")
+
+    def test_personal_info_rejects_out_of_range_values(self):
+        self.client.force_login(self.client_user)
+
+        response = self.client.post(
+            reverse("personal_info"),
+            {"weight_kg": "401", "training_days": "8"},
+        )
+
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("weight_kg", response.context["form"].errors)
+        self.assertIn("training_days", response.context["form"].errors)
+        self.profile.refresh_from_db()
+        self.assertIsNone(self.profile.weight_kg)
+        self.assertIsNone(self.profile.training_days)
+
+    def test_client_detail_is_limited_to_assigned_trainer(self):
+        self.client.force_login(self.trainer)
+        response = self.client.get(reverse("client_detail", args=[self.profile.pk]))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, self.client_user.username)
+
+        other_trainer = User.objects.create_user(
+            username="other-trainer",
+            password="test-password",
+            is_trainer=True,
+        )
+        self.client.force_login(other_trainer)
+        response = self.client.get(reverse("client_detail", args=[self.profile.pk]))
+
+        self.assertEqual(response.status_code, 404)

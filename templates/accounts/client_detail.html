@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}{{ profile.user }}{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>{{ profile.user }}</h1>
+    <a href="{% url 'clients' %}">Zpět na klienty</a>
+</div>
+
+<h2>Osobní údaje</h2>
+<dl class="details">
+    <dt>Věk</dt>
+    <dd>{{ profile.age|default:"-" }}</dd>
+
+    <dt>Výška</dt>
+    <dd>{% if profile.height_cm %}{{ profile.height_cm }} cm{% else %}-{% endif %}</dd>
+
+    <dt>Hmotnost</dt>
+    <dd>{% if profile.weight_kg %}{{ profile.weight_kg|floatformat:"-1" }} kg{% else %}-{% endif %}</dd>
+
+    <dt>Cílová hmotnost</dt>
+    <dd>{% if profile.target_weight_kg %}{{ profile.target_weight_kg|floatformat:"-1" }} kg{% else %}-{% endif %}</dd>
+
+    <dt>Hlavní cíl</dt>
+    <dd>{{ profile.get_goal_display|default:"-" }}</dd>
+
+    <dt>Cíl vlastními slovy</dt>
+    <dd>{{ profile.goal_note|default:"-"|linebreaksbr }}</dd>
+
+    <dt>Zkušenosti</dt>
+    <dd>{{ profile.get_experience_display|default:"-" }}</dd>
+
+    <dt>Tréninků týdně</dt>
+    <dd>{{ profile.training_days|default:"-" }}</dd>
+
+    <dt>Zranění, omezení</dt>
+    <dd>{{ profile.limitations|default:"-"|linebreaksbr }}</dd>
+</dl>
+
+<h2>Plány</h2>
+<ul>
+    {% for plan in plans %}
+        <li>
+            <a href="{% url 'plan_detail' plan.pk %}">{{ plan.name }}</a>
+            {% if not plan.is_active %}<span class="muted">(ukončený)</span>{% endif %}
+        </li>
+    {% empty %}
+        <li class="muted">Klient zatím nemá žádný plán.</li>
+    {% endfor %}
+</ul>
+<a class="button" href="{% url 'plan_create' %}">Nový plán</a>
+{% endblock %}

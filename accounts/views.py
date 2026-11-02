@@ -1,10 +1,11 @@
 from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required
+from django.contrib import messages
 from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.http import require_POST
 
 from .decorators import trainer_required
-from .forms import AddClientForm, RegisterForm
+from .forms import AddClientForm, PersonalInfoForm, RegisterForm
 from .models import ClientProfile
 
 
@@ -28,6 +29,35 @@ def home(request):
 def clients_list(request):
     clients = request.user.clients.select_related("user")
     return render(request, "accounts/clients.html", {"clients": clients})
+
+
+@login_required
+def personal_info(request):
+    profile, _ = ClientProfile.objects.get_or_create(user=request.user)
+    if request.method == "POST":
+        form = PersonalInfoForm(request.POST, instance=profile)
+        if form.is_valid():
+            form.save()
+            messages.success(request, "Údaje byly uloženy.")
+            return redirect("personal_info")
+    else:
+        form = PersonalInfoForm(instance=profile)
+    return render(request, "accounts/personal_info.html", {"form": form})
+
+
+@trainer_required
+def client_detail(request, pk):
+    profile = get_object_or_404(
+        ClientProfile.objects.select_related("user"),
+        pk=pk,
+        trainer=request.user,
+    )
+    plans = profile.plans.filter(trainer=request.user)
+    return render(
+        request,
+        "accounts/client_detail.html",
+        {"profile": profile, "plans": plans},
+    )
 
 
 @trainer_required

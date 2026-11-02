@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Osobní údaje{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>Osobní údaje</h1>
+</div>
+
+<form method="post" class="card">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <p class="muted">Tyto údaje vidí pouze váš trenér. Vyplňte jen to, co chcete sdílet.</p>
+    <button type="submit" class="button">Uložit</button>
+</form>
+{% endblock %}

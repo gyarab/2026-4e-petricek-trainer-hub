@@ -12,6 +12,41 @@ class RegisterForm(UserCreationForm):
         fields = ("username", "email", "first_name", "last_name")
 
 
+class PersonalInfoForm(forms.ModelForm):
+    class Meta:
+        model = ClientProfile
+        fields = (
+            "birth_date",
+            "height_cm",
+            "weight_kg",
+            "target_weight_kg",
+            "goal",
+            "goal_note",
+            "experience",
+            "training_days",
+            "limitations",
+        )
+        labels = {
+            "birth_date": "Datum narození",
+            "height_cm": "Výška (cm)",
+            "weight_kg": "Hmotnost (kg)",
+            "target_weight_kg": "Cílová hmotnost (kg)",
+            "goal": "Hlavní cíl",
+            "goal_note": "Cíl vlastními slovy",
+            "experience": "Zkušenosti s cvičením",
+            "training_days": "Kolikrát týdně můžu trénovat",
+            "limitations": "Zranění nebo omezení",
+        }
+        widgets = {
+            "birth_date": forms.DateInput(
+                format="%Y-%m-%d",
+                attrs={"type": "date"},
+            ),
+            "goal_note": forms.Textarea(attrs={"rows": 3}),
+            "limitations": forms.Textarea(attrs={"rows": 3}),
+        }
+
+
 class AddClientForm(forms.Form):
     username = forms.CharField(max_length=150, label="Uživatelské jméno klienta")
 
