@@ -15,6 +15,12 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
+```
+git add .
+git commit -m ""
+git push
+```
+
 Administrace: http://127.0.0.1:8000/admin/
 
 
