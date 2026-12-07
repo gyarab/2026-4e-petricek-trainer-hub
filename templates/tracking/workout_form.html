@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Zapsat trénink{% endblock %}
+{% block content %}
+<div class="page-header">
+    <div>
+        <h1>Zapsat trénink</h1>
+        <p class="muted">{{ day.plan.name }} / {{ day.name }}</p>
+    </div>
+    <a href="{% url 'my_plan' %}">Zpět na plán</a>
+</div>
+
+{% if error %}<p class="messages">{{ error }}</p>{% endif %}
+
+<form method="post">
+    {% csrf_token %}
+    {{ formset.management_form }}
+
+    <div class="card">
+        {{ session_form.as_p }}
+    </div>
+
+    <p><button type="button" class="button button-outline" id="fillFromPlan">Vyplnit podle plánu</button></p>
+
+    {% for row in rows %}
+        {% ifchanged row.item.pk %}
+            <h3 class="exercise-heading">
+                {{ row.item.exercise.name }}
+                {% include "exercises/_video_button.html" with exercise=row.item.exercise %}
+                <span class="muted">
+                    plán:
+                    {% if row.item.target_sets %}{{ row.item.target_sets }} x{% endif %}
+                    {% if row.item.target_reps %}{{ row.item.target_reps }} opak.{% endif %}
+                    {% if row.item.target_weight != None %}{{ row.item.target_weight|floatformat:"-2" }} kg{% endif %}
+                    {% if row.item.target_seconds %}{{ row.item.target_seconds }} s{% endif %}
+                </span>
+            </h3>
+        {% endifchanged %}
+
+        <div class="set-row">
+            {% for hidden in row.form.hidden_fields %}{{ hidden }}{% endfor %}
+            {{ row.form.exercise.errors }}
+            <span class="set-label">Série {{ row.n }}</span>
+            {% for field in row.fields %}
+                <label>
+                    {{ field.label }}
+                    {{ field }}
+                    {{ field.errors }}
+                </label>
+            {% endfor %}
+        </div>
+    {% endfor %}
+
+    <p style="margin-top: 2rem;"><button type="submit" class="button">Uložit trénink</button></p>
+</form>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/workout.js' %}"></script>
+{% endblock %}

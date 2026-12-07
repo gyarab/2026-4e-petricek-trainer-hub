@@ -48,4 +48,5 @@
     {% endfor %}
 </ul>
 <a class="button" href="{% url 'plan_create' %}">Nový plán</a>
+<a class="button button-outline" href="{% url 'client_workouts' profile.pk %}">Tréninky klienta</a>
 {% endblock %}

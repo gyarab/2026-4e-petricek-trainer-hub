@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{% if owner %}Tréninky: {{ owner.user }}{% else %}Moje tréninky{% endif %}{% endblock %}
+{% block content %}
+<div class="page-header">
+    <h1>{% if owner %}Tréninky: {{ owner.user }}{% else %}Moje tréninky{% endif %}</h1>
+    {% if owner %}
+        <a href="{% url 'client_detail' owner.pk %}">Zpět na klienta</a>
+    {% else %}
+        <a href="{% url 'my_plan' %}">Můj plán</a>
+    {% endif %}
+</div>
+
+{% for session in sessions %}
+    <div class="day-card">
+        <h3>
+            <span>{{ session.date|date:"j. n. Y" }}
+                {% if session.plan_day %}
+                    <span class="muted">/ {{ session.plan_day.plan.name }} - {{ session.plan_day.name }}</span>
+                {% endif %}
+            </span>
+            {% if not owner %}
+                <form method="post" action="{% url 'workout_delete' session.pk %}" class="inline-form"
+                      onsubmit="return confirm('Opravdu smazat tento trénink?');">
+                    {% csrf_token %}
+                    <button type="submit" class="link-button">Smazat</button>
+                </form>
+            {% endif %}
+        </h3>
+        {% if session.note %}<p class="muted">{{ session.note }}</p>{% endif %}
+        <table class="table">
+            <thead>
+                <tr><th>Cvik</th><th>Série</th><th>Opak.</th><th>Kg</th><th>Čas (s)</th></tr>
+            </thead>
+            <tbody>
+            {% for s in session.sets.all %}
+                <tr>
+                    <td>{{ s.exercise.name }}</td>
+                    <td>{{ s.set_number }}</td>
+                    <td>{{ s.reps|default:"-" }}</td>
+                    <td>{% if s.weight != None %}{{ s.weight|floatformat:"-2" }}{% else %}-{% endif %}</td>
+                    <td>{{ s.duration_seconds|default:"-" }}</td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% empty %}
+    <p class="muted">
+        {% if owner %}Klient zatím nezapsal žádný trénink.{% else %}Zatím jste nezapsal žádný trénink.{% endif %}
+    </p>
+{% endfor %}
+{% endblock %}

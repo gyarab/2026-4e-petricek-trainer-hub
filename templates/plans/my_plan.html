@@ -16,7 +16,12 @@
 
     {% for day in plan.days.all %}
         <div class="day-card">
-            <h3>{{ day.name }}</h3>
+            <h3>
+                <span>{{ day.name }}</span>
+                {% if day.items.all %}
+                    <a class="button button-small" href="{% url 'workout_log' day.pk %}">Zapsat trénink</a>
+                {% endif %}
+            </h3>
             {% if day.items.all %}
                 <table class="table">
                     <thead>

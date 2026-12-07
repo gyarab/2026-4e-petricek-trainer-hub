@@ -10,6 +10,10 @@
         </div>
     </section>
 
+    <div class="quick-action">
+        <a class="pill-button" href="{% url 'workout_start' %}">Zapsat trénink</a>
+    </div>
+
     <div class="button-grid">
         <a class="big-button" href="{% url 'exercise_list' %}">Cviky</a>
         {% if user.is_trainer %}
@@ -17,6 +21,7 @@
             <a class="big-button" href="{% url 'plan_list' %}">Moje plány</a>
         {% endif %}
         <a class="big-button" href="{% url 'my_plan' %}">Můj plán</a>
+        <a class="big-button" href="{% url 'workout_list' %}">Moje tréninky</a>
         <a class="big-button" href="{% url 'personal_info' %}">Osobní údaje</a>
     </div>
 

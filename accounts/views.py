@@ -1,6 +1,7 @@
 from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required
 from django.contrib import messages
+from django.db.models import Max
 from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.http import require_POST
 
@@ -27,7 +28,9 @@ def home(request):
 
 @trainer_required
 def clients_list(request):
-    clients = request.user.clients.select_related("user")
+    clients = request.user.clients.select_related("user").annotate(
+        last_workout=Max("sessions__date")
+    )
     return render(request, "accounts/clients.html", {"clients": clients})
 
 

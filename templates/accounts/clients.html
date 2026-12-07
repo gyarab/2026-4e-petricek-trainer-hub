@@ -9,7 +9,7 @@
 <table class="table">
     <thead>
         <tr>
-            <th>Jméno</th><th>Uživatelské jméno</th><th>E-mail</th><th>Výška (cm)</th><th></th>
+            <th>Jméno</th><th>Uživatelské jméno</th><th>E-mail</th><th>Výška (cm)</th><th>Poslední trénink</th><th></th>
         </tr>
     </thead>
     <tbody>
@@ -19,6 +19,7 @@
                 <td>{{ profile.user.username }}</td>
                 <td>{{ profile.user.email }}</td>
                 <td>{{ profile.height_cm|default:"-" }}</td>
+                <td>{{ profile.last_workout|date:"j. n. Y"|default:"-" }}</td>
                 <td>
                     <form method="post" action="{% url 'client_remove' profile.pk %}" class="inline-form">
                         {% csrf_token %}
@@ -27,7 +28,7 @@
                 </td>
             </tr>
         {% empty %}
-            <tr><td colspan="5">Zatím nemáte žádné klienty.</td></tr>
+            <tr><td colspan="6">Zatím nemáte žádné klienty.</td></tr>
         {% endfor %}
     </tbody>
 </table>
