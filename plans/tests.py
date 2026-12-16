@@ -101,6 +101,31 @@ class PlanManagementTests(TestCase):
             form.fields["client"].queryset.values_list("pk", flat=True),
         )
 
+    def test_plan_exercise_form_orders_and_labels_exercises_by_muscle_group(self):
+        first = Exercise.objects.create(
+            name="Z Press",
+            category=Exercise.Category.STRENGTH,
+            muscle_group="Ramena",
+            tracking_type=Exercise.TrackingType.SETS_REPS,
+        )
+        second = Exercise.objects.create(
+            name="A Row",
+            category=Exercise.Category.STRENGTH,
+            muscle_group="Záda",
+            tracking_type=Exercise.TrackingType.SETS_REPS,
+        )
+
+        form = PlanExerciseForm(trainer=self.trainer)
+
+        self.assertEqual(
+            list(form.fields["exercise"].queryset),
+            [self.global_exercise, self.optional_weight_exercise, first, second],
+        )
+        self.assertEqual(
+            form.fields["exercise"].label_from_instance(first),
+            "Ramena: Z Press",
+        )
+
     def test_trainer_can_create_plan_day_and_validated_exercise(self):
         create_response = self.client.post(
             reverse("plan_create"),

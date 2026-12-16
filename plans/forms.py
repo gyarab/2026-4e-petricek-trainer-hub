@@ -60,6 +60,13 @@ class PlanExerciseForm(forms.ModelForm):
         super().__init__(*args, **kwargs)
         self.fields["exercise"].queryset = Exercise.objects.filter(
             Q(created_by__isnull=True) | Q(created_by=trainer)
+        ).order_by("muscle_group", "name")
+        self.fields["exercise"].label_from_instance = (
+            lambda exercise: (
+                f"{exercise.muscle_group}: {exercise.name}"
+                if exercise.muscle_group
+                else exercise.name
+            )
         )
 
     def clean(self):

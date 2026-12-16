@@ -16,9 +16,9 @@ class Exercise(models.Model):
         MOBILITY = "MOBILITY", "Mobilita"
 
     class TrackingType(models.TextChoices):
-        SETS_REPS_WEIGHT = "SETS_REPS_WEIGHT", "Série, opakování a váha"
-        REPS_OPT_WEIGHT = "REPS_OPT_WEIGHT", "Série, opakování a volitelná váha"
-        SETS_REPS = "SETS_REPS", "Série a opakování (s vlastní vahou)"
+        SETS_REPS_WEIGHT = "SETS_REPS_WEIGHT", "Série, opakování a hmotnost"
+        REPS_OPT_WEIGHT = "REPS_OPT_WEIGHT", "Série, opakování, volitelná hmotnost"
+        SETS_REPS = "SETS_REPS", "Série a opakování (vlastní váha)"
         TIME = "TIME", "Čas"
         DISTANCE_TIME = "DISTANCE_TIME", "Vzdálenost a čas"
 

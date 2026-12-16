@@ -2,6 +2,7 @@ from django.contrib.auth.decorators import login_required
 from django.db.models import Q
 from django.shortcuts import get_object_or_404, redirect, render
 
+from accounts.models import ClientProfile
 from accounts.decorators import trainer_required
 
 from .forms import ExerciseForm
@@ -14,10 +15,14 @@ def exercise_list(request):
         condition = Q(created_by__isnull=True) | Q(created_by=request.user)
     else:
         condition = Q(created_by__isnull=True)
-        trainer_id = request.user.client_profile.trainer_id
+        trainer_id = (
+            ClientProfile.objects.filter(user=request.user)
+            .values_list("trainer_id", flat=True)
+            .first()
+        )
         if trainer_id:
             condition |= Q(created_by_id=trainer_id)
-    exercises = Exercise.objects.filter(condition)
+    exercises = Exercise.objects.filter(condition).order_by("name")
     return render(request, "exercises/list.html", {"exercises": exercises})
 
 

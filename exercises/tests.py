@@ -89,6 +89,51 @@ class ExerciseViewsTests(TestCase):
             reverse("exercise_edit", args=[self.global_exercise.pk]),
         )
 
+    def test_exercise_list_renders_searchable_rows_for_available_exercises(self):
+        Exercise.objects.create(
+            name="Beta Run",
+            category=Exercise.Category.CARDIO,
+            muscle_group="Nohy",
+            tracking_type=Exercise.TrackingType.TIME,
+        )
+        Exercise.objects.create(
+            name="Alpha Run",
+            category=Exercise.Category.CARDIO,
+            muscle_group="Nohy",
+            tracking_type=Exercise.TrackingType.TIME,
+        )
+        Exercise.objects.create(
+            name="Run by another trainer",
+            category=Exercise.Category.CARDIO,
+            muscle_group="Nohy",
+            tracking_type=Exercise.TrackingType.TIME,
+            created_by=self.other_trainer,
+        )
+        self.client.force_login(self.trainer)
+
+        response = self.client.get(
+            reverse("exercise_list"),
+        )
+
+        self.assertContains(response, 'id="exerciseSearch"')
+        self.assertContains(response, 'id="exerciseTable"')
+        self.assertContains(response, 'data-category="Kardio"')
+        self.assertContains(response, 'data-muscle="Nohy"')
+        self.assertContains(response, 'data-tracking="Čas"')
+        self.assertContains(response, "static/js/exercise_filters.js")
+        self.assertContains(response, "Alpha Run")
+        self.assertContains(response, "Beta Run")
+        self.assertNotContains(response, "Run by another trainer")
+
+    def test_client_without_profile_can_view_global_exercises(self):
+        self.client_user.client_profile.delete()
+        self.client.force_login(self.client_user)
+
+        response = self.client.get(reverse("exercise_list"))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, self.global_exercise.name)
+
     def test_trainer_can_create_only_an_exercise_owned_by_them(self):
         self.client.force_login(self.trainer)
 

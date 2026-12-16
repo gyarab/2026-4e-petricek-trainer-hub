@@ -1,0 +1,1913 @@
+[
+  {
+    "model": "exercises.exercise",
+    "pk": 102,
+    "fields": {
+      "name": "Incline Barbell Bench Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 103,
+    "fields": {
+      "name": "Decline Barbell Bench Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 104,
+    "fields": {
+      "name": "Dumbbell Bench Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 105,
+    "fields": {
+      "name": "Incline Dumbbell Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 106,
+    "fields": {
+      "name": "Decline Dumbbell Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 107,
+    "fields": {
+      "name": "Dumbbell Chest Fly",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 108,
+    "fields": {
+      "name": "Incline Dumbbell Fly",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 109,
+    "fields": {
+      "name": "Cable Chest Fly",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 110,
+    "fields": {
+      "name": "Low-to-High Cable Fly",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 111,
+    "fields": {
+      "name": "High-to-Low Cable Fly",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 112,
+    "fields": {
+      "name": "Pec Deck Machine",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 113,
+    "fields": {
+      "name": "Chest Press Machine",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 114,
+    "fields": {
+      "name": "Push-Ups",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 115,
+    "fields": {
+      "name": "Weighted Dips",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Hrudn\u00edk",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 117,
+    "fields": {
+      "name": "Chin-Ups",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 118,
+    "fields": {
+      "name": "Lat Pulldown",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 119,
+    "fields": {
+      "name": "Close-Grip Lat Pulldown",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 120,
+    "fields": {
+      "name": "Wide-Grip Lat Pulldown",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 121,
+    "fields": {
+      "name": "Seated Cable Row",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 122,
+    "fields": {
+      "name": "Close-Grip Cable Row",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 123,
+    "fields": {
+      "name": "Bent-Over Barbell Row",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 124,
+    "fields": {
+      "name": "Pendlay Row",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 125,
+    "fields": {
+      "name": "T-Bar Row",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 126,
+    "fields": {
+      "name": "Chest-Supported Row",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 127,
+    "fields": {
+      "name": "One-Arm Dumbbell Row",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 128,
+    "fields": {
+      "name": "Machine Row",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 129,
+    "fields": {
+      "name": "Straight-Arm Cable Pulldown",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 130,
+    "fields": {
+      "name": "Rack Pulls",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Z\u00e1da",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 131,
+    "fields": {
+      "name": "Seated Dumbbell Shoulder Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 132,
+    "fields": {
+      "name": "Standing Dumbbell Shoulder Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 133,
+    "fields": {
+      "name": "Barbell Overhead Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 134,
+    "fields": {
+      "name": "Arnold Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 135,
+    "fields": {
+      "name": "Machine Shoulder Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 136,
+    "fields": {
+      "name": "Dumbbell Lateral Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 137,
+    "fields": {
+      "name": "Cable Lateral Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 138,
+    "fields": {
+      "name": "Machine Lateral Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 139,
+    "fields": {
+      "name": "Front Dumbbell Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 140,
+    "fields": {
+      "name": "Cable Front Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 141,
+    "fields": {
+      "name": "Reverse Dumbbell Fly",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 142,
+    "fields": {
+      "name": "Reverse Pec Deck",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 143,
+    "fields": {
+      "name": "Face Pulls",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 144,
+    "fields": {
+      "name": "Upright Barbell Row",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 145,
+    "fields": {
+      "name": "Landmine Shoulder Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Ramena",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 146,
+    "fields": {
+      "name": "Barbell Bicep Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 147,
+    "fields": {
+      "name": "EZ-Bar Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 148,
+    "fields": {
+      "name": "Dumbbell Bicep Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 149,
+    "fields": {
+      "name": "Alternating Dumbbell Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 150,
+    "fields": {
+      "name": "Hammer Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 151,
+    "fields": {
+      "name": "Cross-Body Hammer Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 152,
+    "fields": {
+      "name": "Incline Dumbbell Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 153,
+    "fields": {
+      "name": "Concentration Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 154,
+    "fields": {
+      "name": "Preacher Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 155,
+    "fields": {
+      "name": "Machine Preacher Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 156,
+    "fields": {
+      "name": "Cable Bicep Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 157,
+    "fields": {
+      "name": "Rope Cable Hammer Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 158,
+    "fields": {
+      "name": "Bayesian Cable Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 159,
+    "fields": {
+      "name": "Spider Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 160,
+    "fields": {
+      "name": "Reverse Barbell Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Biceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 161,
+    "fields": {
+      "name": "Rope Triceps Pushdown",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 162,
+    "fields": {
+      "name": "Straight-Bar Triceps Pushdown",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 163,
+    "fields": {
+      "name": "Reverse-Grip Pushdown",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 164,
+    "fields": {
+      "name": "Overhead Cable Triceps Extension",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 165,
+    "fields": {
+      "name": "Dumbbell Overhead Triceps Extension",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 166,
+    "fields": {
+      "name": "Single-Arm Cable Extension",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 167,
+    "fields": {
+      "name": "EZ-Bar Skull Crushers",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 168,
+    "fields": {
+      "name": "Dumbbell Skull Crushers",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 169,
+    "fields": {
+      "name": "Close-Grip Bench Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 170,
+    "fields": {
+      "name": "Bench Dips",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 171,
+    "fields": {
+      "name": "Parallel-Bar Triceps Dips",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 172,
+    "fields": {
+      "name": "Diamond Push-Ups",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 173,
+    "fields": {
+      "name": "Triceps Kickbacks",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 174,
+    "fields": {
+      "name": "Machine Triceps Extension",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 175,
+    "fields": {
+      "name": "Cross-Body Cable Triceps Extension",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Triceps",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 177,
+    "fields": {
+      "name": "Front Squat",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 178,
+    "fields": {
+      "name": "Goblet Squat",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 179,
+    "fields": {
+      "name": "Hack Squat",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 180,
+    "fields": {
+      "name": "Smith Machine Squat",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 181,
+    "fields": {
+      "name": "Leg Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 182,
+    "fields": {
+      "name": "Bulgarian Split Squat",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 183,
+    "fields": {
+      "name": "Walking Lunges",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 184,
+    "fields": {
+      "name": "Reverse Lunges",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 185,
+    "fields": {
+      "name": "Forward Lunges",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 186,
+    "fields": {
+      "name": "Dumbbell Step-Ups",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 187,
+    "fields": {
+      "name": "Leg Extension",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 188,
+    "fields": {
+      "name": "Seated Leg Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 189,
+    "fields": {
+      "name": "Lying Leg Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 190,
+    "fields": {
+      "name": "Standing Leg Curl",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 191,
+    "fields": {
+      "name": "Romanian Deadlift",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 192,
+    "fields": {
+      "name": "Conventional Deadlift",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 193,
+    "fields": {
+      "name": "Sumo Deadlift",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 194,
+    "fields": {
+      "name": "Stiff-Leg Deadlift",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 195,
+    "fields": {
+      "name": "Jefferson Squat",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Nohy",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 196,
+    "fields": {
+      "name": "Barbell Hip Thrust",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 197,
+    "fields": {
+      "name": "Smith Machine Hip Thrust",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 198,
+    "fields": {
+      "name": "Glute Bridge",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 199,
+    "fields": {
+      "name": "Single-Leg Glute Bridge",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 200,
+    "fields": {
+      "name": "Cable Glute Kickback",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 201,
+    "fields": {
+      "name": "Machine Glute Kickback",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 202,
+    "fields": {
+      "name": "Hip Abduction Machine",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 203,
+    "fields": {
+      "name": "Cable Hip Abduction",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 204,
+    "fields": {
+      "name": "Cable Hip Adduction",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 205,
+    "fields": {
+      "name": "Sumo Squat",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 206,
+    "fields": {
+      "name": "Frog Pumps",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 207,
+    "fields": {
+      "name": "Cable Pull-Through",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 208,
+    "fields": {
+      "name": "45-Degree Hip Extension",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 209,
+    "fields": {
+      "name": "Reverse Hyperextension",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 210,
+    "fields": {
+      "name": "Banded Lateral Walks",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "H\u00fd\u017ed\u011b a boky",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 211,
+    "fields": {
+      "name": "Standing Calf Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 212,
+    "fields": {
+      "name": "Seated Calf Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 213,
+    "fields": {
+      "name": "Leg Press Calf Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 214,
+    "fields": {
+      "name": "Smith Machine Calf Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 215,
+    "fields": {
+      "name": "Single-Leg Calf Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 216,
+    "fields": {
+      "name": "Donkey Calf Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 217,
+    "fields": {
+      "name": "Bodyweight Calf Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 218,
+    "fields": {
+      "name": "Dumbbell Calf Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 219,
+    "fields": {
+      "name": "Elevated Calf Raise",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 220,
+    "fields": {
+      "name": "Tibialis Raises",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "L\u00fdtka",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 221,
+    "fields": {
+      "name": "Crunches",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 222,
+    "fields": {
+      "name": "Reverse Crunches",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 223,
+    "fields": {
+      "name": "Cable Crunches",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 224,
+    "fields": {
+      "name": "Decline Sit-Ups",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 225,
+    "fields": {
+      "name": "Hanging Leg Raises",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 226,
+    "fields": {
+      "name": "Hanging Knee Raises",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 227,
+    "fields": {
+      "name": "Captain's Chair Knee Raises",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 228,
+    "fields": {
+      "name": "Ab Wheel Rollouts",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 229,
+    "fields": {
+      "name": "Plank",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 230,
+    "fields": {
+      "name": "Side Plank",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 231,
+    "fields": {
+      "name": "Russian Twists",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "REPS_OPT_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 232,
+    "fields": {
+      "name": "Bicycle Crunches",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 233,
+    "fields": {
+      "name": "Mountain Climbers",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 234,
+    "fields": {
+      "name": "Pallof Press",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 235,
+    "fields": {
+      "name": "Ab Crunch Machine",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "B\u0159icho a st\u0159ed t\u011bla",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 236,
+    "fields": {
+      "name": "Treadmill Running",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "DISTANCE_TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 237,
+    "fields": {
+      "name": "Incline Treadmill Walking",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "DISTANCE_TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 238,
+    "fields": {
+      "name": "Stationary Cycling",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "DISTANCE_TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 239,
+    "fields": {
+      "name": "Spinning Bike",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "DISTANCE_TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 240,
+    "fields": {
+      "name": "Elliptical Trainer",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "DISTANCE_TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 241,
+    "fields": {
+      "name": "Stair Climber",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "DISTANCE_TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 242,
+    "fields": {
+      "name": "Rowing Machine",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "DISTANCE_TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 243,
+    "fields": {
+      "name": "SkiErg",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "DISTANCE_TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 244,
+    "fields": {
+      "name": "Battle Ropes",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 245,
+    "fields": {
+      "name": "Burpees",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 246,
+    "fields": {
+      "name": "Box Jumps",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "SETS_REPS",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 247,
+    "fields": {
+      "name": "Jump Rope",
+      "description": "",
+      "category": "CARDIO",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 248,
+    "fields": {
+      "name": "Kettlebell Swings",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "SETS_REPS_WEIGHT",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 249,
+    "fields": {
+      "name": "Sled Push",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  },
+  {
+    "model": "exercises.exercise",
+    "pk": 250,
+    "fields": {
+      "name": "Farmer's Walk",
+      "description": "",
+      "category": "STRENGTH",
+      "muscle_group": "Cel\u00e9 t\u011blo",
+      "tracking_type": "TIME",
+      "video_url": "",
+      "created_by": null
+    }
+  }
+]

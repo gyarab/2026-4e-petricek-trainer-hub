@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load static %}
 {% block title %}Cviky{% endblock %}
 {% block content %}
 <div class="page-header">
@@ -7,17 +8,31 @@
         <a class="button" href="{% url 'exercise_create' %}">Nový cvik</a>
     {% endif %}
 </div>
-<table class="table">
+
+<div class="table-tools">
+    <input type="search" id="exerciseSearch" autocomplete="off"
+           placeholder="Hledat podle názvu nebo svalové skupiny" aria-label="Hledat cvik">
+    <span class="tools-count"><span id="resultCount">{{ exercises|length }}</span> cviků</span>
+    <button type="button" class="link-button" id="resetFilters" hidden>Zrušit filtry</button>
+</div>
+
+<table class="table" id="exerciseTable">
     <thead>
         <tr>
-            <th>Název</th><th>Kategorie</th><th>Svalová skupina</th><th>Evidence</th>
+            <th data-col="name"><button type="button" class="th-button">Název</button></th>
+            <th data-col="category"><button type="button" class="th-button">Kategorie</button></th>
+            <th data-col="muscle"><button type="button" class="th-button">Svalová skupina</button></th>
+            <th data-col="tracking"><button type="button" class="th-button">Evidence</button></th>
             <th>Návod</th>
             {% if user.is_trainer %}<th></th>{% endif %}
         </tr>
     </thead>
     <tbody>
     {% for e in exercises %}
-        <tr>
+        <tr data-name="{{ e.name }}"
+            data-category="{{ e.get_category_display }}"
+            data-muscle="{{ e.muscle_group }}"
+            data-tracking="{{ e.get_tracking_type_display }}">
             <td>{{ e.name }}</td>
             <td>{{ e.get_category_display }}</td>
             <td>{{ e.muscle_group }}</td>
@@ -33,9 +48,14 @@
                 </td>
             {% endif %}
         </tr>
-    {% empty %}
-        <tr><td colspan="6">Zatím nejsou žádné cviky.</td></tr>
     {% endfor %}
+        <tr id="noResults" hidden>
+            <td colspan="{% if user.is_trainer %}6{% else %}5{% endif %}">Žádný cvik neodpovídá hledání.</td>
+        </tr>
     </tbody>
 </table>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/exercise_filters.js' %}"></script>
 {% endblock %}
